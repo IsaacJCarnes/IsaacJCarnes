@@ -45,7 +45,7 @@ My primary experience is with TypeScript, JavaScript, Angular, Node.js, and .NET
 | Portfolio | [ij-portfolio](https://github.com/IsaacJCarnes/ij-portfolio) |
 | Card Graphix | [card-graphix-firebase](https://github.com/IsaacJCarnes/card-graphix-firebase) |
 | Tileset Viewer | [TilesetViewer](https://github.com/IsaacJCarnes/TilesetViewer) |
-| Maze Generator | [MazeGen](https://github.com/IsaacJCarnes/MazeGen) |
+| Gitizen | [Gitizen](https://github.com/IsaacJCarnes/Gitizen) |
 
 ---
 
